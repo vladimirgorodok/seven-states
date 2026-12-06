@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "prefer_related_applications": false,
+  "name": "Семь состояний — чакральный атлас",
+  "short_name": "Семь состояний",
+  "description": "Ритм недели, карта чакр и спокойные практики",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#100e20",
+  "theme_color": "#100e20",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
