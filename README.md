@@ -1,11 +1,22 @@
 # Семь состояний — чакральный атлас
 
+[![Build APK](https://github.com/vladimirgorodok/seven-states/actions/workflows/build-apk.yml/badge.svg)](https://github.com/vladimirgorodok/seven-states/actions/workflows/build-apk.yml)
+
 Ритм недели, интерактивная карта чакр и спокойные практики.
 
 ## Что это
 
 Автономное приложение без привязки к внешним платформам и аккаунтам.
 Android-сборка (Capacitor) включает интерфейс внутрь APK.
+
+## Установка (Android)
+
+Готовый APK — на странице релиза:
+
+**[Скачать Семь состояний APK](https://github.com/vladimirgorodok/seven-states/releases/latest/download/seven-states.apk)** · [все релизы](https://github.com/vladimirgorodok/seven-states/releases)
+
+APK собирается автоматически в GitHub Actions при каждом изменении
+(workflow `build-apk.yml`) и прикладывается к релизу по тегу `v*`.
 
 ## Возможности
 
