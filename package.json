@@ -6,7 +6,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "android": "bash android/build-apk.sh \"Семь состояний\" ru.sevenstates.app \"#100e20\""
+    "android": "bash android/build-apk.sh \"Семь состояний\" ru.sevenstates.app \"#100e20\" lumen-seven-states"
   },
   "dependencies": {
     "@hookform/resolvers": "3.10.0",
